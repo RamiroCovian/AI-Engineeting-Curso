@@ -1,3 +1,4 @@
 google-genai      # SDK oficial de Google para Gemini
 python-dotenv     # Carga variables desde el archivo .env
 pydantic          # Validacion y modelos de datos tipados
+langchain
